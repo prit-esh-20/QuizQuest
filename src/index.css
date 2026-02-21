@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Rajdhani:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-white font-['Inter',_sans-serif] overflow-x-hidden min-h-screen selection:bg-neon-pink selection:text-white m-0 p-0;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-['Rajdhani',_sans-serif] tracking-wider;
+  }
+}
+
+@layer utilities {
+  .text-glow-blue {
+    text-shadow: 0 0 8px rgba(0,243,255,0.8), 0 0 16px rgba(0,243,255,0.6);
+  }
+  .text-glow-purple {
+    text-shadow: 0 0 8px rgba(176,38,255,0.8), 0 0 16px rgba(176,38,255,0.6);
+  }
+  .text-glow-pink {
+    text-shadow: 0 0 8px rgba(255,0,127,0.8), 0 0 16px rgba(255,0,127,0.6);
+  }
+  .glass-card {
+    @apply bg-glass border border-white/10 backdrop-blur-md rounded-2xl;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0f0f1a; 
+}
+::-webkit-scrollbar-thumb {
+  background: #1a1a2e; 
+  border: 1px solid #b026ff;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b026ff; 
+  box-shadow: 0 0 10px #b026ff;
+}
+
+/* Hide default browser password reveal buttons */
+input::-ms-reveal,
+input::-ms-clear {
+  display: none;
+}
+
+input::-webkit-contacts-auto-fill-button,
+input::-webkit-credentials-auto-fill-button {
+  visibility: hidden;
+  display: none !important;
+  pointer-events: none;
+  position: absolute;
+  right: 0;
+}
+
+/* Chrome/Safari password reveal */
+*::-webkit-reveal {
+  display: none;
+}

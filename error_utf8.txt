@@ -1,0 +1,3 @@
+﻿src/pages/participant/Leaderboard.tsx(63,27): error TS6133: 'isBronze' is declared but its value is never read.
+src/pages/participant/QuizPage.tsx(4,17): error TS6133: 'Zap' is declared but its value is never read.
+src/pages/participant/QuizPage.tsx(33,20): error TS2503: Cannot find namespace 'NodeJS'.
